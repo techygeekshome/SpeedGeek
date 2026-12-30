@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/SpeedGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/SpeedGeek/releases)
 [![Platform](https://img.shields.io/badge/browser-Chrome%20%7C%20Edge%20%7C%20Firefox-0078d4)](#%EF%B8%8F-download--install)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=speedgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
-[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/speedgeek/) · [License](#-license)
+[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/speedgeek/?utm_source=github&utm_medium=referral&utm_campaign=speedgeek) · [License](#-license)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 Speed up or slow down any video or audio in your browser, from 0.1x to 16x, with a key press or a click. SpeedGeek remembers the speed you like for each site and puts it back when a site tries to change it.
 
-The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/speedgeek/).
+The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/speedgeek/?utm_source=github&utm_medium=referral&utm_campaign=speedgeek).
 
 ## 📸 Screenshots
 
@@ -121,13 +121,13 @@ SpeedGeek is free and always will be. If it saved you some time, you can [buy us
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/SpeedGeek/issues) or [get in touch](https://techygeekshome.info/contact/). Pull requests are welcome.
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/SpeedGeek/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=speedgeek). Pull requests are welcome.
 
 ## 📄 License
 
 GPL-3.0. Free for everyone, including commercial use.
 
-SpeedGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info).
+SpeedGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=speedgeek).
 
 © 2026 TechyGeeksHome.
 
@@ -135,8 +135,8 @@ SpeedGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=speedgeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=speedgeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
