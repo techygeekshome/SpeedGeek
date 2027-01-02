@@ -115,6 +115,8 @@ The code in this repo is the Chromium version. `manifest.firefox.json` is the Fi
 
 SpeedGeek has no account, no analytics and sends nothing anywhere. The only things it stores, on your own computer, are your settings and the speed you chose for each site.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 SpeedGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.

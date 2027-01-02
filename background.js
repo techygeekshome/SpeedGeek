@@ -112,3 +112,8 @@ B.runtime.onInstalled.addListener(async (d) => {
 });
 B.runtime.onStartup.addListener(syncScripts);
 syncScripts();
+
+// After an update, the page offers "See what's new" once (links.js). Nothing opens by itself.
+chrome.runtime.onInstalled.addListener((d) => {
+  if (d.reason === 'update' && d.previousVersion !== chrome.runtime.getManifest().version) chrome.storage.local.set({ whatsNew: true });
+});
