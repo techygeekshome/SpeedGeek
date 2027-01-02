@@ -6,7 +6,7 @@
 #   SpeedGeek-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js defaults.js content.js popup.html popup.css popup.js options.html options.js icons"
+FILES="links.js background.js defaults.js content.js popup.html popup.css popup.js options.html options.js icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/SpeedGeek*.zip

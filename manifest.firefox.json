@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "SpeedGeek: Video Speed Controller",
   "short_name": "SpeedGeek",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Speed up or slow down any video or audio, 0.1x to 16x, with keys or a click. Remembers your speed per site. Free and open source.",
   "permissions": [
     "storage",
